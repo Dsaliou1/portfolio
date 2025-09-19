@@ -1,0 +1,75 @@
+/* cette page est reservé à la gestion de la responsivité de la page index.html */
+@media screen and (max-width: 810px) {
+    .profil{
+        flex-wrap: wrap;
+        width: 80%;
+    }
+    .profil-img, .profil-information{
+        padding: 0;
+        min-width: 100%;
+        margin-top: 45px;
+      } 
+  }
+
+  /* responsivité à deux colonnes de pour toute la page */
+  @media screen and (max-width: 974px) {
+    .menu-principal .menu {
+        display: none;
+    }
+    #EducationAndExperience{
+        padding: 60px;
+    }
+    .menu-principal {
+        margin: 14px;
+        width: 46px;
+        height: 40px;
+        border: solid 1px #21cff3;
+        background: url('icon/menu-outline.svg');
+        background-size: contain;
+        cursor: pointer;
+    }
+    .menu-logo {
+        width: 95%;
+    }
+    .ctn-service-items, .ctn-widget{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .ctn-card-work {
+        grid-template-columns: 1fr 1fr;
+        padding: 0 30px;
+    }
+    .ctn-contact {
+        margin: 45px;
+    }
+  }
+ 
+  /* responsivité à une colonne de pour toute la page */
+  @media screen and (max-width: 652px) {
+    .ctn-service-items{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    #EducationAndExperience, .ctn-widget{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    .experience, .education{
+        margin: auto;
+    }
+    .ctn-card-work {
+        grid-template-columns: 1fr;
+        padding: 0;
+    }
+    .ctn-contact {
+        flex-direction: column;
+        margin: 0 10px;
+        padding: 30px 0;
+    }
+    .ctn-contact > div {
+        width: 100%;
+    }
+    .ctn-contact button {
+        margin-bottom: 28px;
+    }    
+  }

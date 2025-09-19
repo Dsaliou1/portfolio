@@ -1,0 +1,8 @@
+header{
+    position: absolute;
+    border: solid;
+    min-width: 100%;
+    min-height: 100%;
+    background-image: url('hero-area.jpg');
+    background-size: cover;
+}
